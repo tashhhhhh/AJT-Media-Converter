@@ -23,7 +23,7 @@ Route every rule to the narrowest scope where it applies—**never sync universa
 
 1. **Tier A — Global (`~/.gemini/`) — universal personal & workstation habits (NEVER synced to repos)**
    - **Global Deterministic Hooks (`~/.gemini/config/hooks.json` + `gitleaks`, 0 prompt tokens)**: Universal safety/hygiene checks enforced programmatically on every repo on this machine (blocking direct `git push` to `main`/`master`, pre-commit/pre-push `gitleaks`).
-   - **Global Preferences (`~/.gemini/AGENTS.md`)**: Universal personal workflow, plain-English communication style, Antigravity UI habits (reviewable `.md` artifacts over modals), and PowerShell `;`-separated one-liners.
+   - **Global Preferences (`~/.gemini/AGENTS.md`)**: Universal personal workflow, plain-English communication style, AI coding agent UI habits (reviewable `.md` artifacts over modals), and PowerShell `;`-separated one-liners.
    - **Global Personal Skills (`~/.gemini/config/skills/<name>/`)**: Cross-repo personal authoring workflows (e.g., `create-skill`) copied as real files (never symlinks).
 2. **Tier B — Pack (`registry/packs.yaml` + `standards/` in `control-center`) — shared rules for one repository archetype**
    - *Use when*: A rule, guardrail fragment, workflow template, or PR checklist applies to one archetype (`anki-addon`, `custom-fork`, `personal-app`, `business-ops`) rather than every repo or a single repo.
